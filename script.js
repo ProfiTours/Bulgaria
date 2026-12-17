@@ -10,3 +10,5 @@ navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', 
   menuButton.setAttribute('aria-expanded', 'false');
   menuButton.textContent = '☰';
 }));
+
+const slides=[...document.querySelectorAll('.hero-slide')]; const captions=['Monasterio de Rila · Bulgaria','Kavala · Grecia','Tsarevets · Bulgaria']; let current=0,timer; let paused=matchMedia('(prefers-reduced-motion: reduce)').matches; const pause=document.querySelector('#pause-slide'); function show(n){current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===current));document.querySelector('#slide-caption').textContent=captions[current];} function restart(){clearInterval(timer);if(!paused)timer=setInterval(()=>show(current+1),5000);pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Reproducir presentación':'Pausar presentación');} document.querySelector('#prev-slide').onclick=()=>{show(current-1);restart();};document.querySelector('#next-slide').onclick=()=>{show(current+1);restart();};pause.onclick=()=>{paused=!paused;restart();};restart();
