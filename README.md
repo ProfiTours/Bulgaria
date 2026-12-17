@@ -1,1 +1,2 @@
-Upload all contents of this folder to the root of your existing GitHub repository. Replace index.html, style.css, script.js and brochure.pdf; upload images folder. Keep existing Pages settings. No build needed.
+Profi Tours V5.0
+Upload contents to existing Bulgaria repository root. Full archive includes existing images and PDF. Update archive assumes V4 assets remain. Quote form opens email client; no backend. WhatsApp number +359879260387 must be confirmed. Maps use Leaflet CDN and OpenStreetMap tiles; dashed lines are schematic, not road routes. Spanish PDF unchanged. Review privacy notice and hosting terms before commercial deployment.
