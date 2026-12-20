@@ -29,3 +29,10 @@
 @media(max-width:1050px){#why .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){#why .trust-credentials{grid-template-columns:1fr;gap:16px;padding:22px}#why .trust-services{border-left:0;border-top:1px solid #b3c9bc;padding:14px 0 0}#why .trust-card{padding:18px 14px}#why .trust-grid{gap:10px}#why .trust-value{font-size:clamp(30px,8vw,42px)}#why .trust-unit{font-size:13px;margin-bottom:12px}#why .trust-links{gap:14px}}
 @media(max-width:355px){#why .trust-grid{grid-template-columns:1fr}}
+
+/* Web3Forms enquiry status */
+#quote-form .quote-status:empty{display:none}
+#quote-form .quote-status{margin:18px 0 0;padding:14px 16px;border:1px solid #dce4e1;border-radius:8px;font-size:14px;line-height:1.55;background:#f0f4f1;color:#173b5b}
+#quote-form .quote-status[data-state="success"]{background:#e8f4ec;border-color:#a6cbb0;color:#215b38}
+#quote-form .quote-status[data-state="error"]{background:#fff1ef;border-color:#e4b7ae;color:#8b2a1e}
+#quote-form button:disabled{opacity:.65;cursor:wait;transform:none}
