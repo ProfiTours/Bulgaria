@@ -28,7 +28,7 @@ form.addEventListener('submit',async e=>{
  const f=form.elements;
  data.tour=f.tour.selectedOptions[0].textContent.trim();
  data.subject='Profi Tours 2027 — '+(form.dataset.b2b?form.dataset.b2bLabel:document.querySelector('#quote h2').textContent)+' — '+data.tour;
- data.enquiry_type=form.dataset.b2b?'B2B / Travel agency':'Group tour';
+ data.enquiry_type=f.tour.value==='Hotel accommodation'?'Hotel accommodation':form.dataset.b2b?'B2B / Travel agency':'Group tour';
  data.language=lang.toUpperCase();
  data.from_name='Profi Tours website';
  sendingQuote=true; sendButton.disabled=true; form.setAttribute('aria-busy','true');
