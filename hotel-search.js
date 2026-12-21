@@ -131,7 +131,7 @@ form.addEventListener('submit',async e=>{
       quote.elements.message.value=[msg.request+': '+h.name+' ('+h.city+')',q.checkIn+' → '+q.checkOut,'Adults: '+q.adults+'; Children ages: '+q.childrenAges.join(', '),'Country: '+q.country,h.room||'',ui.meals[h.meal]||'',(priced?ui.priceFor+': ':'')+shown].filter(Boolean).join('\n');
       document.getElementById('quote').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});quote.elements.name.focus({preventScroll:true});
      });
-     cost.append(button);card.append(photo,detail,cost);rows.append(card);
+     cost.append(button);if(h.bookable && window.ProfiBooking){const b=node('button',window.ProfiBooking.label,'button button-green booking-primary');b.type='button';b.addEventListener('click',()=>window.ProfiBooking.open(h,q));cost.prepend(b);}card.append(photo,detail,cost);rows.append(card);
     }
    }
    sort.addEventListener('change',()=>render(sort.value));render('default');
