@@ -63,3 +63,26 @@
 .featured-grid .hotel-price {font-size:1rem}
 @media(max-width:850px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.featured-grid{grid-template-columns:1fr}}
+
+/* Live prices and offers */
+#hotel-search-form{background:#f5f8f6;padding:22px;border:1px solid #dce8e1;border-radius:16px}
+#hotel-search-form legend{color:#173b5b;font-size:1.15rem}
+.search-hint,.hotel-price-note{color:#65756e;font-size:.88rem;line-height:1.5;margin:0 0 16px}
+.offer-list{display:flex;flex-direction:column;gap:14px}
+.offer-row{display:grid;grid-template-columns: minmax(150px, 30%) minmax(0,1fr) minmax(180px,26%);gap:0;min-height:180px;border:1px solid #dce8e1;background:white;border-radius:14px;overflow:hidden}
+.offer-photo{min-height:180px;background:#edf3ee;overflow:hidden}
+.offer-photo img{width:100%;height:100%;min-height:180px;max-height:225px;object-fit:cover;display:block}
+.offer-detail,.offer-cost{display:flex;flex-direction:column;gap:7px;padding:18px}
+.offer-detail h3{margin:0;color:#173b5b;font-size:1.2rem;line-height:1.25}
+.offer-detail p,.offer-cost p{margin:0;line-height:1.4;font-size:.88rem}
+.offer-detail .hotel-meta{color:#61746b}
+.offer-status{font-size:.77rem;font-weight:650;align-self:start;border-radius:5px;padding:4px 7px;background:#e8f4ec;color:#246947}
+.offer-status.request{background:#fff3dc;color:#875b15}
+.offer-cost{border-left:1px solid #e6ece8;align-items:flex-end;text-align:right;justify-content:center}
+.offer-cost .hotel-price{font-size:clamp(1.25rem,2.4vw,1.8rem);font-weight:750;color:#173b5b;white-space:normal;overflow-wrap:anywhere}
+.offer-cost .button{margin-top:5px;max-width:100%;text-align:center;white-space:normal}
+.offer-price-caption{color:#65756e}
+.offer-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.offer-toolbar select{max-width:100%;padding:8px;border:1px solid #d4dfd8;border-radius:7px;background:#fff;color:#173b5b}
+@media(max-width:760px){.offer-row{grid-template-columns:140px minmax(0,1fr)}.offer-cost{grid-column:1/-1;border-left:0;border-top:1px solid #e6ece8;align-items:flex-start;text-align:left}.offer-photo img{min-height:100%;max-height:210px}}
+@media(max-width:440px){.offer-row{grid-template-columns:1fr}.offer-photo,.offer-photo img{min-height:0;height:185px}.offer-cost{grid-column:auto}.offer-detail,.offer-cost{padding:14px}}
